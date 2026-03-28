@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Marketing Strategy",
+        "icon": "https://img.icons8.com/color/48/marketing.png"
+    },
+    {
+        "name": "Customer Care",
+        "icon": "https://img.icons8.com/color/48/customer-support.png"
+    },
+    {
+        "name": "Content Creation",
+        "icon": "https://img.icons8.com/color/48/copywriter.png"
+    },
+    {
+        "name": "Poster Design (Canva)",
+        "icon": "https://img.icons8.com/color/48/canva.png"
+    },
+    {
+        "name": "Need Analysis",
+        "icon": "https://img.icons8.com/color/48/search-property.png"
+    },
+    {
+        "name": "Social Media Management",
+        "icon": "https://img.icons8.com/color/48/share--v1.png"
+    },
+    {
+        "name": "MS Office Suite",
+        "icon": "https://img.icons8.com/color/48/microsoft-office2019.png"
+    },
+    {
+        "name": "Teamwork",
+        "icon": "https://img.icons8.com/color/48/groups.png"
+    },
+    {
+        "name": "Time Management",
+        "icon": "https://img.icons8.com/color/48/alarm-clock.png"
+    }
+]
